@@ -744,7 +744,7 @@ a.term-row:hover{ border-color: #3b82f6; background: rgba(59, 130, 246, .08); }
 }
 @media (max-width: 960px){
     .hero{ padding-top: 48px; }
-    .hero-grid{ grid-template-columns: 1fr; gap: 40px; }
+    .hero-grid{ grid-template-columns: minmax(0, 1fr); gap: 40px; }
     .about-grid,
     .contact-grid,
     .project-featured .project-body{ grid-template-columns: 1fr; }
@@ -1172,3 +1172,7 @@ textarea{
     .hero h1{ font-size: min(60px, calc((100vw - 120px) * 0.056)); }
     .hero h1 .role{ white-space: nowrap; }
 }
+
+/* Project card without a public link (private client system) */
+.private-note{ display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+.private-note i{ font-size: 15px; }
