@@ -4,22 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Mohamed Aathif — Computer Science undergraduate and software engineer from Kandy, Sri Lanka. Building and shipping full-stack web applications for real clients with React, TypeScript, Node.js and MongoDB.">
-    <meta name="theme-color" content="#f7f9fc">
+    <meta name="theme-color" content="#090911">
 
     <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
     <link rel="stylesheet" href="./engineer.css">
 
     <title>Mohamed Aathif · Software Engineer</title>
+    <link rel='stylesheet' href='./studio.css'>
+    <link rel="stylesheet" href="./mobile.css">
 </head>
 <body>
-    <!-- Background animation: code symbols drifting up behind the whole page -->
-    <div class="code-rain" id="codeRain" aria-hidden="true"></div>
-
+    <span class="cursor-halo" aria-hidden="true"></span>
+    <canvas class="particles" aria-hidden="true"></canvas>
     <!-- ========== NAV ========== -->
     <header class="nav" id="nav">
         <div class="container nav-inner">
             <a href="#top" class="logo" aria-label="Mohamed Aathif — home">
-                <span class="br">&lt;</span>aathif<span class="br">/&gt;</span><span class="caret" aria-hidden="true"></span>
+                <span class="mark">✳</span> Aathif.
             </a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about"><span class="num">01</span>About</a></li>
@@ -32,7 +33,7 @@
                 <i class="uil uil-file-download-alt"></i> Résumé
             </a>
             <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-                <i class="uil uil-bars"></i>
+                ☰
             </button>
         </div>
     </header>
@@ -45,75 +46,29 @@
                 <div class="hero-grid">
                     <div>
                         <div class="hero-id">
-                            <div class="avatar"><img src="./profile.webp" alt="Mohamed Aathif"></div>
-                            <span class="status"><span class="dot"></span> Open to software engineering roles</span>
+                            <span class="status"><span class="dot"></span> Open to work</span>
                         </div>
-                        <p class="eyebrow">// hello, world — I'm</p>
-                        <h1>Mohamed Aathif<span class="role">Software Engineer.</span></h1>
-                        <p class="lede">
-                            <strong>Computer Science undergraduate</strong> with 1.5+ years of hands-on UX at Orbit360,
-                            now building and shipping full-stack web applications for real clients with
-                            React, TypeScript, Node.js and MongoDB.
-                        </p>
-                        <div class="hero-meta">
-                            <span><i class="uil uil-map-marker"></i> Kandy, Sri Lanka</span>
-                            <span><i class="uil uil-graduation-cap"></i> University of Ruhuna</span>
-                            <span><i class="uil uil-briefcase-alt"></i> Orbit360 (Pvt) Ltd</span>
-                        </div>
+                        <h1>Mohamed<br><em>Aathif.</em></h1>
+                        <p class="discipline">Software Engineer <span>×</span> UX Designer</p>
+                        <p class="intro">Based in Kandy, Sri Lanka. I design interfaces and build full-stack applications for Sri Lankan businesses.</p>
                         <div class="hero-cta">
-                            <a class="btn btn-accent" href="#projects">View projects <i class="uil uil-arrow-right"></i></a>
-                            <a class="btn" href="PreviewCV.html"><i class="uil uil-file-alt"></i> Preview CV</a>
+                            <a class="btn btn-accent" href="#projects">View projects ↘</a>
+                            <a class="btn" href="PreviewCV.html">Preview CV ↗</a>
                         </div>
                         <div class="socials">
-                            <a class="social" href="https://github.com/Aathifmhd" target="_blank" rel="noopener" aria-label="GitHub"><i class="uil uil-github-alt"></i></a>
-                            <a class="social" href="https://www.linkedin.com/in/mohamed-aathif169" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="uil uil-linkedin-alt"></i></a>
-                            <a class="social" href="https://www.behance.net/mohamedaathif11" target="_blank" rel="noopener" aria-label="Behance"><i class="uil uil-behance"></i></a>
-                            <a class="social" href="mailto:aathifmhd2000@gmail.com" aria-label="Email"><i class="uil uil-envelope"></i></a>
+                            <a class="social" href="https://github.com/Aathifmhd" target="_blank" rel="noopener" aria-label="GitHub">GitHub ↗</a>
+                            <a class="social" href="https://www.linkedin.com/in/mohamed-aathif169" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn ↗</a>
+                            <a class="social" href="https://www.behance.net/mohamedaathif11" target="_blank" rel="noopener" aria-label="Behance">Behance ↗</a>
+                            <a class="social" href="mailto:aathifmhd2000@gmail.com" aria-label="Email">Email ↗</a>
                         </div>
                     </div>
 
-                    <div class="code-window" id="codeWindow" aria-label="Code editor">
-                        <div class="cw-bar">
-                            <div class="cw-lights" aria-hidden="true"><span></span><span></span><span></span></div>
-                            <div class="cw-tabs" id="cwTabs" role="tablist" aria-label="Open files">
-                                <div class="cw-tab active" role="tab" aria-selected="true" tabindex="0" data-id="engineer"><b>TS</b> engineer.ts</div>
-                            </div>
-                            <button class="cw-add" id="cwAdd" type="button" title="New tab — try the code pad" aria-label="Open a new tab"><i class="uil uil-plus"></i><span>New</span></button>
-                        </div>
-                        <div class="cw-body" id="cwStatic">
-                            <ol>
-<li style="--i:0"><span class="t-com">// engineer.ts — compiled from my CV</span></li>
-<li style="--i:1"><span class="t-key">const</span> <span class="t-var">engineer</span> <span class="t-pun">=</span> <span class="t-pun">{</span></li>
-<li style="--i:2">  <span class="t-prop">name</span><span class="t-pun">:</span> <span class="t-str">"Mohamed Aathif"</span><span class="t-pun">,</span></li>
-<li style="--i:3">  <span class="t-prop">role</span><span class="t-pun">:</span> <span class="t-str">"Software Engineer"</span><span class="t-pun">,</span></li>
-<li style="--i:4">  <span class="t-prop">degree</span><span class="t-pun">:</span> <span class="t-str">"BSc Computer Science"</span><span class="t-pun">,</span></li>
-<li style="--i:5">  <span class="t-prop">frontend</span><span class="t-pun">:</span> <span class="t-pun">[</span><span class="t-str">"React"</span><span class="t-pun">,</span> <span class="t-str">"TypeScript"</span><span class="t-pun">],</span></li>
-<li style="--i:6">  <span class="t-prop">backend</span><span class="t-pun">:</span> <span class="t-pun">[</span><span class="t-str">"Node.js"</span><span class="t-pun">,</span> <span class="t-str">"Express"</span><span class="t-pun">],</span></li>
-<li style="--i:7">  <span class="t-prop">database</span><span class="t-pun">:</span> <span class="t-pun">[</span><span class="t-str">"MongoDB"</span><span class="t-pun">,</span> <span class="t-str">"PostgreSQL"</span><span class="t-pun">],</span></li>
-<li style="--i:8">  <span class="t-prop">shipping</span><span class="t-pun">:</span> <span class="t-str">"regalhw.lk ERP &amp; POS"</span><span class="t-pun">,</span></li>
-<li style="--i:9">  <span class="t-prop">available</span><span class="t-pun">:</span> <span class="t-bool">true</span><span class="t-pun">,</span></li>
-<li style="--i:10"><span class="t-pun">};</span></li>
-<li style="--i:11"> </li>
-<li style="--i:12"><span class="t-key">export default</span> <span class="t-var">engineer</span><span class="t-pun">;</span> <span class="cursor" aria-hidden="true"></span></li>
-                            </ol>
-                        </div>
-                        <div class="cw-editor" id="cwEditor" hidden>
-                            <div class="ed-gutter" id="edGutter" aria-hidden="true"></div>
-                            <div class="ed-area">
-                                <pre class="ed-hl" aria-hidden="true"><code id="edHl"></code></pre>
-                                <textarea class="ed-input" id="edInput" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off" aria-label="Code pad. Press Escape to leave the editor."></textarea>
-                            </div>
-                        </div>
-                        <div class="cw-foot">
-                            <span id="cwLeft">main ● UTF-8 · TypeScript</span>
-                            <span class="ok" id="cwRight">✓ 0 problems</span>
-                        </div>
-                    </div>
+                    <figure class="portrait"><img src="./portrait.png" alt="Mohamed Aathif" fetchpriority="high"></figure>
                 </div>
 
                 <div class="stats reveal">
                     <div class="stat"><b>1.5+ yrs</b><span>UX experience at Orbit360</span></div>
-                    <div class="stat"><b>8</b><span>Projects built</span></div>
+                    <div class="stat"><b>10</b><span>Projects built</span></div>
                     <div class="stat"><b>5</b><span>POS terminals in production</span></div>
                     <div class="stat"><b>Nov 2027</b><span>BSc Computer Science</span></div>
                 </div>
@@ -125,7 +80,7 @@
             <div class="container">
                 <div class="section-head reveal">
                     <span class="idx">01 / about</span>
-                    <h2>Designer's eye, engineer's discipline.</h2>
+                    <h2>Designer's eye, <em>engineer's discipline.</em></h2>
                 </div>
                 <div class="about-grid">
                     <div class="card about-text reveal">
@@ -136,7 +91,7 @@
                             things I build are considered from both sides: how people use them, and how they're made.</p>
                         <div class="focus">
                             <i class="uil uil-crosshair"></i>
-                            <span><b>Currently:</b> building with React, TypeScript, Node.js and MongoDB for clients in Sri Lanka and the Maldives.</span>
+                            <span><b>Currently:</b> building with React, TypeScript, Node.js and MongoDB for clients in Sri Lanka.</span>
                         </div>
                     </div>
                     <div class="edu">
@@ -166,7 +121,7 @@
             <div class="container">
                 <div class="section-head reveal">
                     <span class="idx">02 / experience</span>
-                    <h2>Where I've been building.</h2>
+                    <h2>Where I've been <em>building.</em></h2>
                 </div>
                 <div class="card gitlog reveal">
                     <div class="gitlog-head">
@@ -214,7 +169,7 @@
             <div class="container">
                 <div class="section-head reveal">
                     <span class="idx">03 / stack</span>
-                    <h2>Tools I ship with.</h2>
+                    <h2>Tools I <em>ship with.</em></h2>
                     <p>From interface to API to database, plus the design and AI tooling that speeds it up.</p>
                 </div>
                 <div class="stack-grid">
@@ -251,15 +206,41 @@
             <div class="container">
                 <div class="section-head reveal">
                     <span class="idx">04 / projects</span>
-                    <h2>Shipped to production.</h2>
+                    <h2>Selected <em>projects.</em></h2>
                     <p>Real systems for real clients, from café ordering in the Maldives to a 5-terminal hardware POS.</p>
                 </div>
 
+                <div class="filters" hidden role="group" aria-label="Filter projects">
+                    <button data-filter="all" aria-pressed="true">All work</button>
+                    <button data-filter="public" aria-pressed="false">Public links</button>
+                    <button data-filter="private" aria-pressed="false">Private</button>
+                </div>
                 <div class="projects">
+                    <article class="card project private reveal">
+                        <div class="cover" aria-hidden="true" style="--paper:#ffbcd7;--dye:#552040">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M18 24H62L56 68H24Z M38 24L48 6H58 M16 24H64 M30 53h1m8 7h1m8-9h1m-11-8h1"/></svg>
+                            <span>BobaLooby</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>BobaLooby</h3>
+                            <p><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></svg> Private client system, no public demo</p>
+                        </div>
+                    </article>
+
+                    <article class="card project private reveal">
+                        <div class="cover" aria-hidden="true" style="--paper:#c1ef90;--dye:#163e2c">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M22 34C33 16 27 9 42 9S55 25 62 37C83 79 0 82 22 34Z M53 48a12 12 0 1 1-24 0a12 12 0 1 1 24 0"/></svg>
+                            <span>Avocado</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Avocado</h3>
+                            <p><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></svg> Private client system, no public demo</p>
+                        </div>
+                    </article>
                     <article class="card project project-featured reveal">
-                        <div class="project-path">
-                            <span><i class="uil uil-folder"></i> ~/projects/butler-cafe-ordering</span>
-                            <span class="badge"><span class="dot"></span> live in production</span>
+                        <div class="cover" aria-hidden="true" style="--paper:#f7cc9f;--dye:#502315">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M12 31H56V45A22 20 0 0 1 12 45Z M56 34H62A9 9 0 0 1 56 52 M8 67H67 M27 22C35 16 21 15 29 7 M41 22C49 16 35 15 43 7"/></svg>
+                            <span>Butler</span>
                         </div>
                         <div class="project-body">
                             <div class="featured-left">
@@ -281,9 +262,9 @@
                     </article>
 
                     <article class="card project project-featured reveal">
-                        <div class="project-path">
-                            <span><i class="uil uil-folder"></i> ~/projects/regal-hardware-erp</span>
-                            <span class="badge"><span class="dot"></span> live in production</span>
+                        <div class="cover" aria-hidden="true" style="--paper:#ffad70;--dye:#3b211a">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M17 12H47L66 31L56 41L37 22H17Z M36 25L10 59L21 69L47 35"/></svg>
+                            <span>Regal Hardware</span>
                         </div>
                         <div class="project-body">
                             <div class="featured-left">
@@ -306,9 +287,9 @@
                     </article>
 
                     <article class="card project reveal">
-                        <div class="project-path">
-                            <span><i class="uil uil-folder"></i> ~/projects/mizdoo-wholesale-pos</span>
-                            <span class="badge repo"><i class="uil uil-lock"></i> client system</span>
+                        <div class="cover" aria-hidden="true" style="--paper:#cbc1ff;--dye:#30205e">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M27 13L8 27L18 40L25 35V67H55V35L62 40L72 27L53 13Q40 33 27 13Z"/></svg>
+                            <span>Mizdoo</span>
                         </div>
                         <div class="project-body">
                             <h3>Mizdoo Clothing — Wholesale POS</h3>
@@ -321,9 +302,9 @@
                     </article>
 
                     <article class="card project reveal">
-                        <div class="project-path">
-                            <span><i class="uil uil-folder"></i> ~/projects/amore-icecream</span>
-                            <span class="badge"><span class="dot"></span> live</span>
+                        <div class="cover" aria-hidden="true" style="--paper:#ffc4b0;--dye:#821d4a">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M24 40L40 72L56 40 M22 40A8 8 0 0 1 22 24A18 18 0 0 1 58 24A8 8 0 0 1 58 40Z M31 42L45 59 M45 42L35 53"/></svg>
+                            <span>Amore</span>
                         </div>
                         <div class="project-body">
                             <h3>Amore Ice Cream — Multi-Branch Ordering</h3>
@@ -336,9 +317,9 @@
                     </article>
 
                     <article class="card project reveal">
-                        <div class="project-path">
-                            <span><i class="uil uil-folder"></i> ~/projects/veloura</span>
-                            <span class="badge"><span class="dot"></span> live</span>
+                        <div class="cover" aria-hidden="true" style="--paper:#e8d7bd;--dye:#382c25">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M10 28L25 11H55L70 28L40 69Z M10 28H70 M40 69L28 28L40 11L52 28Z"/></svg>
+                            <span>Veloura</span>
                         </div>
                         <div class="project-body">
                             <h3>Veloura — Luxury Retail Storefront</h3>
@@ -351,9 +332,9 @@
                     </article>
 
                     <article class="card project reveal">
-                        <div class="project-path">
-                            <span><i class="uil uil-folder"></i> ~/projects/yyr-international</span>
-                            <span class="badge"><span class="dot"></span> live</span>
+                        <div class="cover" aria-hidden="true" style="--paper:#96d3fb;--dye:#0c3263">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M68 40a28 28 0 1 1-56 0a28 28 0 1 1 56 0 M12 40H68 M40 12Q12 40 40 68Q68 40 40 12Z"/></svg>
+                            <span>YYR</span>
                         </div>
                         <div class="project-body">
                             <h3>YYR International Trading</h3>
@@ -366,9 +347,9 @@
                     </article>
 
                     <article class="card project reveal">
-                        <div class="project-path">
-                            <span><i class="uil uil-folder"></i> ~/projects/gloss-workx</span>
-                            <span class="badge"><span class="dot"></span> live</span>
+                        <div class="cover" aria-hidden="true" style="--paper:#b3e6e6;--dye:#103644">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M12 56V42L22 24H53L65 42V56Z M16 39H60 M22 48H28 M49 48H55 M18 57V63 M59 57V63 M63 6V20 M56 13H70"/></svg>
+                            <span>Gloss Workx</span>
                         </div>
                         <div class="project-body">
                             <h3>Gloss Workx — Car Detailing</h3>
@@ -381,9 +362,9 @@
                     </article>
 
                     <article class="card project reveal">
-                        <div class="project-path">
-                            <span><i class="uil uil-folder"></i> ~/projects/exam-management-system</span>
-                            <span class="badge repo"><i class="uil uil-github-alt"></i> repo</span>
+                        <div class="cover" aria-hidden="true" style="--paper:#acbaff;--dye:#1b2259">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"><path d="M17 10H63V70H17Z M28 25H52 M28 36H46 M29 51L37 59L52 45"/></svg>
+                            <span>Exam Management</span>
                         </div>
                         <div class="project-body">
                             <h3>Exam Management System</h3>
@@ -409,7 +390,7 @@
             <div class="container">
                 <div class="section-head reveal">
                     <span class="idx">05 / contact</span>
-                    <h2>Let's build something.</h2>
+                    <h2>Let's build <em>something.</em></h2>
                     <p>Hiring for a software engineering role, or have a project in mind? I'd like to hear about it.</p>
                 </div>
                 <div class="contact-grid">
@@ -464,8 +445,11 @@
         </div>
     </footer>
 
-    <script src="./code-rain.js"></script>
     <script src="./engineer.js"></script>
+    <script src="./touch.js"></script>
+    <script src="./cursor.js"></script>
+    <script src="./particles.js"></script>
+    <script src="./hero.js"></script>
     <script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
   import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-analytics.js";
